@@ -1,4 +1,4 @@
-// Last updated: 16/12/2026, 18:22:02
+// Last updated: 16/12/2026, 18:22:09
 1class Solution {
 2    public int longestSubarray(int[] nums) {
 3        int n = nums.length;
